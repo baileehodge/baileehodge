@@ -1,4 +1,5 @@
-## Hi there 👋
+## Hey kiddos 👋
+I'm probably working on [Slurm](https://github.com/SchedMD/slurm)
 
 <!--
 **baileehodge/baileehodge** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
